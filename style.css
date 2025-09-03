@@ -1,0 +1,216 @@
+body {
+    background: linear-gradient(90deg, #101c12 0%, #16a34a 60%, #101c12 100%);
+    color: #d4ffd4;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+header {
+    background: #0a3d0a;
+    padding: 20px;
+    text-align: center;
+}
+h1 {
+    margin: 0;
+    color: #baffba;
+    letter-spacing: 1px;
+}
+header p {
+    color: #baffba;
+}
+nav {
+    background: #111;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 15px 0;
+    border-bottom: 1px solid #16a34a;
+}
+nav a, nav button, .btn-arredondado, .produto button, .carrinho .remover, .gmail-form button {
+    border-radius: 18px !important;
+    transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 8px rgba(22,163,74,0.08);
+    background: linear-gradient(90deg, #16a34a 60%, #0a3d0a 100%);
+    color: #fff !important;
+    border: none;
+    padding: 12px 28px;
+    font-size: 1em;
+    cursor: pointer;
+    font-weight: bold;
+    outline: none;
+    text-decoration: none;
+    display: inline-block;
+}
+nav a:hover, nav button:hover, .btn-arredondado:hover, .produto button:hover, .gmail-form button:hover {
+    background: linear-gradient(90deg, #0a3d0a 60%, #16a34a 100%);
+    color: #baffba !important;
+    box-shadow: 0 4px 16px rgba(22,163,74,0.18);
+}
+.section {
+    display: none;
+}
+.section.active {
+    display: block;
+}
+.produtos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 30px 0;
+    gap: 24px;
+}
+.produto {
+    background: linear-gradient(90deg, #16281a 60%, #101c12 100%);
+    border: 1px solid #16a34a;
+    border-radius: 10px;
+    margin: 15px;
+    padding: 20px;
+    width: 250px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+}
+.produto img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    background: #101c12;
+}
+.carrinho {
+    background: linear-gradient(90deg, #16281a 60%, #101c12 100%);
+    border: 1px solid #16a34a;
+    border-radius: 10px;
+    padding: 20px;
+    width: 350px;
+    margin: 30px auto;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+}
+.carrinho h2 {
+    color: #baffba;
+}
+.carrinho ul {
+    list-style: none;
+    padding: 0;
+}
+.carrinho li {
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.carrinho .remover {
+    background: #e53935 !important;
+    color: #fff !important;
+    padding: 6px 16px;
+    font-size: 0.95em;
+    border: none;
+    margin-left: 10px;
+}
+.carrinho .remover:hover {
+    background: #b71c1c !important;
+    color: #fff !important;
+}
+.total {
+    font-weight: bold;
+    color: #16a34a;
+    font-size: 1.2em;
+}
+.gmail-form {
+    background: linear-gradient(100deg, #16a34a 10%, #16281a 80%, #101c12 100%);
+    border: 2px solid #16a34a;
+    border-radius: 18px;
+    padding: 32px 24px;
+    width: 370px;
+    margin: 40px auto;
+    text-align: center;
+    box-shadow: 0 4px 24px rgba(22,163,74,0.18), 0 2px 8px rgba(0,0,0,0.10);
+    transition: box-shadow 0.2s;
+}
+.gmail-form h2 {
+    color: #fff;
+    margin-bottom: 18px;
+    text-shadow: 0 2px 8px #16a34a44;
+}
+.gmail-form label {
+    color: #baffba;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 4px;
+    text-align: left;
+    margin-left: 10%;
+}
+.gmail-form input[type="text"],
+.gmail-form input[type="tel"],
+.gmail-form input[type="email"] {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1.5px solid #baffba;
+    width: 80%;
+    margin-bottom: 16px;
+    background: #101c12;
+    color: #baffba;
+    font-size: 1em;
+    box-shadow: 0 2px 8px #16a34a22;
+    transition: border 0.2s, box-shadow 0.2s;
+}
+.gmail-form input[type="text"]:focus,
+.gmail-form input[type="tel"]:focus,
+.gmail-form input[type="email"]:focus {
+    border: 2px solid #16a34a;
+    background: #16281a;
+    color: #fff;
+    box-shadow: 0 0 0 2px #16a34a55;
+}
+.gmail-form button {
+    margin-top: 10px;
+    margin-bottom: 5px;
+    width: 100%;
+    transition: background 0.2s, color 0.2s; 
+}
+.gmail-form .info-leiga {
+    background: rgba(22,163,74,0.12);
+    color: #baffba;
+    border-radius: 8px;
+    padding: 10px;
+    margin-top: 18px;
+    font-size: 0.98em;
+    border-left: 4px solid #16a34a;
+}
+#mensagem-cadastro {
+    font-weight: bold;
+    font-size: 1.05em;
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+.info-leiga {
+    background: #101c12;
+    color: #baffba;
+    border-radius: 8px;
+    padding: 10px;
+    margin-top: 20px;
+    font-size: 0.98em;
+}
+.carrinho-lateral {
+    position: fixed;
+    top: 90px;
+    right: 0;
+    width: 370px;
+    max-width: 95vw;
+    z-index: 100;
+    background: transparent;
+    box-shadow: none;
+}
+@media (max-width: 900px) {
+    .carrinho-lateral {
+        position: static;
+        width: 100%;
+        max-width: 100%;
+        margin: 0 auto 20px auto;
+    }
+}
+footer {
+    background: #111;
+    color: #baffba !important;
+}
